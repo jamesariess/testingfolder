@@ -1,4 +1,4 @@
-"<?php
+<?php
 /**
  * Authentication Middleware - Protects routes, checks session and remember me
  */
@@ -79,4 +79,3 @@ class AuthMiddleware {
         return true;
     }
 }
-"

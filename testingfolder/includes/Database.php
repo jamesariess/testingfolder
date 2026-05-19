@@ -1,4 +1,4 @@
-"<?php
+<?php
 /**
  * Database Connection Singleton using PDO
  * Secure, prepared statements only
@@ -14,7 +14,7 @@ class Database {
         $password = '';
         $charset = 'utf8mb4';
 
-        $dsn = \"mysql:host=$host;dbname=$dbname;charset=$charset\";
+        $dsn = "mysql:host=$host;dbname=$dbname;charset=$charset";
         $options = [
             PDO::ATTR_ERRMODE            => PDO::ERRMODE_EXCEPTION,
             PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
@@ -40,4 +40,3 @@ class Database {
         return $this->pdo;
     }
 }
-"

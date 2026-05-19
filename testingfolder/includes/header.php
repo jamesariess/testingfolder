@@ -1,4 +1,4 @@
-"<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang=\"en\">
 <head>
     <meta charset=\"UTF-8\">
@@ -70,8 +70,7 @@
         $message = get_flash($type);
         if ($message) {
             $bgColor = ['success' => 'green', 'error' => 'red', 'warning' => 'yellow', 'info' => 'blue'][$type];
-            echo \"<script>showToast('" . addslashes($message) . "', '" . $type . "', '" . $bgColor . "')</script>\";
+            echo "<script>showToast('" . addslashes($message) . "', '" . $type . "', '" . $bgColor . "')</script>";
         }
     }
     ?>
-"

@@ -1,4 +1,4 @@
-"<?php
+<?php
 /**
  * User Model - Handles all user database operations
  */
@@ -106,4 +106,3 @@ class User {
         return $stmt->fetch()['count'];
     }
 }
-"

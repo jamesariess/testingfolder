@@ -1,4 +1,4 @@
-"<?php
+<?php
 /**
  * Logout handler - destroys session and clears cookies
  */
@@ -38,4 +38,4 @@ session_destroy();
 // Set flash and redirect
 set_flash('info', 'You have been logged out successfully.');
 header('Location: login.php');
-exit;"
+exit;

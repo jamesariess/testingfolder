@@ -1,4 +1,4 @@
-"<?php
+<?php
 /**
  * Authentication Controller - Handles login, register, logout, password reset
  */
@@ -225,4 +225,3 @@ class AuthController {
         setcookie('remember_token', $token, time() + 86400 * 30, '/', '', false, true);
     }
 }
-"

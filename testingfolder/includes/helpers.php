@@ -1,4 +1,4 @@
-"<?php
+<?php
 /**
  * Helper functions: CSRF, validation, sanitization, flash messages
  */
@@ -137,4 +137,3 @@ function record_login_attempt($email, $success) {
     $stmt = $db->prepare('INSERT INTO login_attempts (email, ip_address, success) VALUES (:email, :ip, :success)');
     $stmt->execute(['email' => $email, 'ip' => $ip, 'success' => $success ? 1 : 0]);
 }
-"
